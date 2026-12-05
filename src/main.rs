@@ -1,5 +1,8 @@
 mod app;
 mod message;
+mod ui;
+mod modules;
+
 
 use iced::Theme;
 use app::App;
