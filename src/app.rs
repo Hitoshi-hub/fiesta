@@ -18,7 +18,7 @@ impl App {
     }
     pub fn view(&self) -> Element<'_, Message> {     
         let content = match self.page{
-            Page::Systeminfo => modules::systeminfo::view(),
+            Page::Systeminfo => modules::systeminfo::view::view(),
             Page::Wifi => modules::wifi::view(),
             Page::Bluetooth => modules::bluetooth::view(),
             Page::Display => modules::display::view(),
